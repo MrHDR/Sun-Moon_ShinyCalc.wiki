@@ -1,1 +1,1 @@
-Welcome to the Sun-Moon_ShinyCalc wiki!
+Welcome to the Sun/Moon Shiny calculator wiki
