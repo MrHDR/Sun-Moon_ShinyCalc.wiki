@@ -1,10 +1,7 @@
-[Will be updated]
+The counter rates are as follows:
 
-0-69 = 1/4096
+1/4096(Charm: 1/1365) from 0-69
 
-70-255 = 1/1024
+1/1024(Charm: 1/683) from 70-255
 
-The chain is max at 255 at 256 it rolls over to 0
-
-
-More Info: https://www.reddit.com/r/pokemon/comments/5hmd9h/spoiler_some_more_indepth_mechanics_on_sos_battle/
+At 256 it rolls back over to 0, meaning the rates go back to 1/4096(Charm: 1/1365), this means 70 new allies have to be called for rates to go back up to 1/1024(Charm: 1/683), once it reaches 255 again it will once again roll over.
