@@ -5,3 +5,5 @@
 1.1 Rewrote Code for calculating rates.
 
 1.1.1 Cleaned up code (206 -> 196 lines)
+
+1.1.2 Fixed Matsuda and Soft reset modes only supporting 4096 encounters.
