@@ -1,9 +1,11 @@
-1.0 Released
+1.0 Released.
 
-1.0.1 Corrected Rates
+1.0.1 Corrected Rates.
 
 1.1 Rewrote Code for calculating rates.
 
-1.1.1 Cleaned up code (206 -> 196 lines)
+1.1.1 Cleaned up code (206 -> 196 lines).
 
 1.1.2 Fixed Matsuda and Soft reset modes only supporting 4096 encounters.
+
+1.1.3 Reduced file size by removing un-used files and code.
