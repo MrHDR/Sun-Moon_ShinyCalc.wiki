@@ -6,6 +6,8 @@
 
 1.1.1 Cleaned up code (206 -> 196 lines).
 
-1.1.2 Fixed Matsuda and Soft reset modes only supporting 4096 encounters.
+1.1.2 Fixed Masuda and Soft reset modes only supporting 4096 encounters.
 
-1.1.3 Reduced file size by removing un-used files and code.
+1.1.3 Reduced file size by removing unused files and code.
+
+1.1.4 Corrected spelling mistakes.
