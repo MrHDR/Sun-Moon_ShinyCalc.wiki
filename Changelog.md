@@ -11,3 +11,5 @@
 1.1.3 Reduced file size by removing unused files and code.
 
 1.1.4 Corrected spelling mistakes.
+
+1.1.5 You can now increase or decrease the counter with the hardware volume buttons.
