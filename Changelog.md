@@ -13,3 +13,5 @@
 1.1.4 Corrected spelling mistakes.
 
 1.1.5 You can now increase or decrease the counter with the hardware volume buttons.
+
+1.2.0 Added Dark Mode, removed Title bar.
