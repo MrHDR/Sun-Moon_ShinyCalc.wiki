@@ -16,4 +16,6 @@
 
 1.2.0 Added Dark Mode, removed Title bar.
 
-1.2.1 Bugfix
+1.2.1 Bugfixes
+
+1.2.2 App icon, Cleaned up code.
