@@ -18,4 +18,4 @@
 
 1.2.1 Bugfixes
 
-1.2.2 App icon, Cleaned up code.
+1.2.2 App icon, Cleaned up code, Improved layout.
