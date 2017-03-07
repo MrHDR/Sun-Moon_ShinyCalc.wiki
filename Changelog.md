@@ -20,6 +20,6 @@
 
 1.2.2 App icon, Cleaned up code, Improved layout.
 
-1.2.3 New App icon
+1.2.3 New App icon.
 
-1.2.4 
+1.2.4 Phone will no longer enter sleep mode when the app is being used.
