@@ -19,3 +19,7 @@
 1.2.1 Bugfixes
 
 1.2.2 App icon, Cleaned up code, Improved layout.
+
+1.2.3 New App icon
+
+1.2.4 
