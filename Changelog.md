@@ -23,3 +23,5 @@
 1.2.3 New App icon.
 
 1.2.4 Phone will no longer enter sleep mode when the app is being used.
+
+1.2.5 Updated to support Android Studio 2.3.0, Updated to Gradle 3.3, Removed un-used files/code, Reduced APK size
